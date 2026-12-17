@@ -4,7 +4,7 @@
 
 This project investigates how Gaussian smoothing affects the low-rank representation of grayscale images using **Singular Value Decomposition (SVD)**. It compares reconstruction quality, estimated storage requirements, and singular-value energy across multiple blur levels and truncated SVD ranks.
 
-The main analysis is implemented in [`svd_gaussian_annotated.ipynb`](svd_gaussian_annotated.ipynb).
+The main analysis is implemented in [`svd_image_compression_gaussian_blur.ipynb`](svd_image_compression_gaussian_blur.ipynb).
 
 ## Objectives
 
