@@ -34,9 +34,9 @@ The notebook downloads three study images from the project's GitHub repository: 
 
 The Frobenius norm measures the overall difference between the original image matrix and its reconstruction:
 
-\[
+$$
 E = \|A-\hat{A}\|_F
-\]
+$$
 
 A smaller value indicates a closer reconstruction.
 
@@ -48,15 +48,15 @@ PSNR expresses mean squared reconstruction error on a logarithmic decibel scale.
 
 For an image matrix with height \(H\), width \(W\), and retained rank \(k\), the notebook estimates the number of values in the SVD representation as:
 
-\[
+$$
 k(H+W+1)
-\]
+$$
 
 The estimated percentage of storage saved is:
 
-\[
+$$
 \left(1-\frac{k(H+W+1)}{HW}\right)\times 100
-\]
+$$
 
 Positive values indicate fewer stored values than the original dense matrix. Negative values indicate that the factor representation is larger.
 
@@ -64,9 +64,9 @@ Positive values indicate fewer stored values than the original dense matrix. Neg
 
 The estimated compression ratio is:
 
-\[
+$$
 \frac{HW}{k(H+W+1)}
-\]
+$$
 
 A larger ratio indicates a smaller estimated representation relative to the original matrix.
 
@@ -74,9 +74,9 @@ A larger ratio indicates a smaller estimated representation relative to the orig
 
 The required rank is the smallest number of leading singular values whose cumulative squared energy reaches the selected threshold:
 
-\[
+$$
 \frac{\sum_{i=1}^{k}s_i^2}{\sum_i s_i^2}\geq 0.90
-\]
+$$
 
 This is an energy-retention criterion, not a direct guarantee of visual quality.
 
